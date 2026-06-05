@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./about.css">
+    <script src="https://kit.fontawesome.com/8b3cdec8fc.js" crossorigin="anonymous"></script>
+    <title>About page</title>
+</head>
+
+<body>
+    <nav>
+        <div class="nav-bar">
+            <a href="./index.html" class="home-icon"><i class="fa-solid fa-house"></i></a>
+
+            <ul class="sidebar">
+                <i class="fa-solid fa-bars" id="menu1 hide" onclick="hideSidebar()"></i>
+                <li><a href="./index.html">Home</a></li>
+                <li><a href="./about.html">About Us</a></li>
+                <li><a href="./contact.html">Contact</a></li>
+            </ul>
+            <i class="fa-solid fa-bars" id="menu" onclick="showSidebar()"></i>
+        </div>
+    </nav>
+
+
+    <img class="back-icon" src="./Bike-Images/BMW/BMW-Logo.jpg" alt="">
+    <img class="back-icon2" src="./Bike-Images/Yamaha/Yamaha.jpg" alt="">
+    <img class="back-icon3" src="./Bike-Images/Kawasaki/Kawasaki.jpg" alt="">
+
+    <scetion id="about">
+        <div class="about-container">
+            <div class="slider-container">
+                <div class="slider">
+                    <img src="./Bike-Images/Ducati/Ducati  Panigale V4.jpg" alt="" class="slider-img">
+                    <img src="./Bike-Images/Triumph/779122804307381763.jpg" alt="" class="slider-img">
+                    <img src="./Bike-Images/Kawasaki/Black wallpaper.jpg" alt="" class="slider-img">
+                    <img src="./Bike-Images/Suzuki/120612096266392984.jpg" alt="" class="slider-img">
+                    <img src="./Bike-Images/Yamaha/YAMAHA R1M.jpg" alt="" class="slider-img">
+                </div>
+            </div>
+            <div class="logos">
+                <a href="./BMW_bikes.html" class="img-logo"><img src="./Bike-Images/BMW/BMW-Logo.jpg" alt=""></a>
+                <a href="./Kawasaki_page.html" class="img-logo"><img src="./Bike-Images/Kawasaki/Kawasaki.jpg"
+                        alt=""></a>
+                <a href="./Ducati_page.html" class="img-logo"><img src="./Bike-Images/Ducati/Ducati logo.jpg"
+                        alt=""></a>
+                <a href="./Suzuki_page.html" class="img-logo"><img src="./Bike-Images/Suzuki/Suzuki logo.jpg"
+                        alt=""></a>
+                <a href="./Yamaha_page.html" class="img-logo"><img src="./Bike-Images/Yamaha/Yamaha.jpg" alt=""></a>
+                <a href="./Triumph_page.html" class="img-logo"><img src="./Bike-Images/Triumph/Triumph logo1.jpg"
+                        alt=""></a>
+            </div>
+        </div>
+    </scetion>
+
+
+    <section id="info">
+        <div class="info-container">
+            <h2 class="header">About Us</h2>
+            <div class="info">
+                <p>A premium bike dealership offers a highly curated, luxury shopping experience. They feature top-tier,
+                    high-performance, and exotic brands with state-of-the-art showrooms, dedicated factory-trained
+                    technicians, on-site bespoke fittings, and comprehensive after-sales support designed to cater to
+                    serious enthusiasts.</p>
+                <ul class="showroom">
+                    <li>Bespoke Design: Showrooms are often expansive, immaculately designed spaces resembling boutique
+                        galleries rather than traditional sales floors.</li>
+                    <li>Model Selection: They house high-end, elite, or exotic models (e.g., Ducati, BMW Motorrad,
+                        Triumph) with significant price tags</li>
+                    <li>Lifestyle Integration: Many locations include dedicated apparel and lifestyle boutiques,
+                        allowing you to purchase premium branded gear and accessories right alongside your vehicle.</li>
+                </ul>
+                <h4>Quick links:</h4>
+                <div class="home-links">
+                    <a href="./BMW_bikes.html" class="quick-links">BMW</a>
+                    <a href="./Kawasaki_page.html" class="quick-links">Kawasaki</a>
+                    <a href="./Yamaha_page.html" class="quick-links">Yamaha</a>
+                    <a href="./Ducati_page.html" class="quick-links">Ducati</a>
+                    <a href="./Suzuki_page.html" class="quick-links">Suzuki</a>
+                    <a href="./Triumph_page.html" class="quick-links">Triumph</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-info">
+                <h2>Bike-League</h2>
+                <p>We hope to see you soon. Your gratest adventure just begun.</p>
+                <div class="about-icon">
+                    <a href="" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="" class="social-icon"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="" class="social-icon"><i class="fa-brands fa-x-twitter"></i></a>
+                </div>
+            </div>
+            
+            <div class="links">
+                <h2>Links</h2>
+                <a href="./BMW_bikes.html" class="bike-links">BMW</a>
+                <a href="./Kawasaki_page.html" class="bike-links">Kawasaki</a>
+                <a href="./Yamaha_page.html" class="bike-links">Yamaha</a>
+                <a href="./Ducati_page.html" class="bike-links">Ducati</a>
+                <a href="./Suzuki_page.html" class="bike-links">Suzuki</a>
+                <a href="./Triumph_page.html" class="bike-links">Triumph</a>
+            </div>
+            <form action="#">
+                <h2>Contact Us</h2>
+                <input type="text" placeholder="Name" name="username">
+                <input type="text" placeholder="Surname" name="surname">
+                <input type="button" value="Submit" name="btn">
+            </form>
+        </div>
+    </footer>
+
+    <script>
+        function showSidebar() {
+            const sidebar = document.querySelector('.sidebar');
+            sidebar.style.display = 'flex';
+        }
+        function hideSidebar() {
+            const sidebar = document.querySelector('.sidebar');
+            sidebar.style.display = 'none';
+        }
+    </script>
+</body>
+
+</html>
